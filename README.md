@@ -4,6 +4,10 @@
 
 **Commissions: [ko-fi.com/oldtechnewart](https://ko-fi.com/oldtechnewart)** | **TikTok: [@dmitrijmusella](https://www.tiktok.com/@dmitrijmusella)**
 
+**New: [play episode 1 in your browser](https://github.com/Dmitrij-Anatolievic/irzik-5516/releases/tag/prg32-ep1)**, from the edition for PRG32, the retro console of Università Parthenope.
+
+**Novità: [gioca la puntata 1 nel browser](https://github.com/Dmitrij-Anatolievic/irzik-5516/releases/tag/prg32-ep1)**, dalla versione per PRG32, la console retro dell'Università Parthenope.
+
 A vertical-scrolling space shooter for Windows, in the spirit of the 1990s classics.
 The spaceships are not made up: they are models born from upcycling, electronic components given another life. I build them by hand, then they are photographed and redrawn for the game.
 
